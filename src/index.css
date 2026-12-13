@@ -1,0 +1,47 @@
+/**
+ * Loads Tailwind CSS and defines Shareat global design tokens and baseline styles.
+ */
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  background-color: #ffffff;
+  color: #1f2937;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+:focus-visible {
+  outline: 3px solid #15803d;
+  outline-offset: 3px;
+}
+
+main section[id] {
+  scroll-margin-top: 5rem;
+}
+
+::selection {
+  background: #dcfce7;
+  color: #166534;
+}
